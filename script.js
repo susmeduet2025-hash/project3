@@ -3,7 +3,7 @@
 // ==========================================
 
 // Address of the backend
-const API_URL = "http://127.0.0.1:8000/students";
+const API_URL = "https://project3-1-7sdt.onrender.com/students";
 
 // Remembers which roll is being edited (null means adding a new student)
 let editingRoll = null;
